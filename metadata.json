@@ -1,0 +1,6 @@
+{
+  "name": "Point",
+  "description": "Plataforma Point para gestionar vistas, suscriptores, likes, comentarios, horas de reproducción y monetización en YouTube y redes sociales, con plan gratuito y paquetes de $1.99 a $16.99.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
